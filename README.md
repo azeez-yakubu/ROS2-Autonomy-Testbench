@@ -1,4 +1,4 @@
-# MSI Vector AI Workstation - ROS2 Autonomy & AI Testbench
+# MSI Vector Workstation - ROS2 Autonomy & Testbench
 This repository stores my custom software modules, perception nodes, and trajectory trackers deployed locally inside a secure container sandbox.
 
 ## 🚀 Deployed Architectures
